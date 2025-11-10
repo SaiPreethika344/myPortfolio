@@ -2,11 +2,11 @@ import React from 'react';
 
 export default function Navbar() {
   return (
-    <nav className="bg-gray-900 text-gray-200 px-4 py-4 flex flex-col sm:flex-row justify-between items-center shadow-md sticky top-0 space-y-2 sm:space-y-0">
+    <nav className="bg-gray-900 text-gray-200 px-4 py-4 flex justify-between items-center shadow-md sticky top-0">
       <div className="text-2xl font-bold text-blue-400 cursor-pointer">
         Preethika Nellutla
       </div>
-      <ul className="flex flex-col sm:flex-row space-y-2 sm:space-y-0 sm:space-x-6 text-base sm:text-lg">
+      <ul className="flex flex-row space-x-6 text-base md:text-lg">
         <li>
           <a href="#about" className="hover:text-blue-400 duration-300">
             About

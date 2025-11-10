@@ -12,7 +12,7 @@ function App() {
       <Navbar />
       <About />
       <Projects />
-      <section className="max-w-5xl mx-auto flex gap-10 p-6 mt-12">
+      <section className="flex flex-col md:flex-row gap-8 max-w-5xl mx-auto my-8 px-4">
         <Skills />
         <Achievements />
       </section>
