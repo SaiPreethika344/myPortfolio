@@ -6,7 +6,7 @@ const projects = [
     title: 'AI-Powered Career Recommendation',
     description:
       'Developed and deployed a web app recommending career paths using AI algorithms. It analyzes user skills and interests to provide personalized suggestions. The app is designed to assist students and professionals in making informed career decisions.',
-    link: 'https://preethika344.github.io/career_finder/', 
+    link: 'https://preethika344.github.io/career_finder/',
   },
   {
     id: 2,
@@ -32,13 +32,23 @@ export default function Projects() {
   return (
     <section id="projects" className="max-w-5xl mx-auto p-6 mt-12">
       <h2 className="text-3xl font-bold mb-8 text-blue-400">Projects</h2>
-      <div className="grid sm:grid-cols-1 md:grid-cols-2 gap-6">
+      <div className="grid grid-cols-1 sm:grid-cols-1 md:grid-cols-2 gap-6">
         {projects.map(({ id, title, description, link }) => (
-          <div key={id} className="bg-gray-800 p-5 rounded-lg shadow-lg hover:shadow-blue-600 duration-300">
+          <div
+            key={id}
+            className="bg-gray-800 p-5 rounded-lg shadow-lg hover:shadow-blue-600 duration-300"
+          >
             <h3 className="font-semibold text-lg mb-2 text-blue-300">{title}</h3>
             <p className="mb-3 text-gray-300">{description}</p>
             {link && (
-                <a href={link} target="_blank" rel="noopener noreferrer" className="text-blue-400" style={{ textDecoration: 'underline' }}>View Project</a>
+              <a
+                href={link}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-blue-400 underline"
+              >
+                View Project
+              </a>
             )}
           </div>
         ))}
